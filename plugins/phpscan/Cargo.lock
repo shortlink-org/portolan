@@ -326,9 +326,9 @@ dependencies = [
 
 [[package]]
 name = "mago-database"
-version = "1.58.2"
+version = "1.65.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "503dc2251eb18f31d1f70f98d83f2a1f55ad699c1a8b9da953a30161afbc3be8"
+checksum = "b50e6b93e5ae005c4028311a5ba0f89c0002643329794e2ce26806540159043d"
 dependencies = [
  "foldhash",
  "glob",
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "mago-span"
-version = "1.58.2"
+version = "1.65.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe6a32c7fa425a2d606b2872c0e2b2464bd84e79fd404e2ad63bfd0e7c186b2b"
+checksum = "3ecd6866b7fff764ab2bd3a71d5a2b895182a4507c9e7a60a6b8e4c9c16b4df7"
 dependencies = [
  "mago-database",
 ]
