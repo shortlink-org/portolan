@@ -326,9 +326,9 @@ dependencies = [
 
 [[package]]
 name = "mago-database"
-version = "1.58.2"
+version = "1.67.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "503dc2251eb18f31d1f70f98d83f2a1f55ad699c1a8b9da953a30161afbc3be8"
+checksum = "b2716cc1bea6d3fd2cfa6f958011ddec4c7a5b50ac146a16a299c1fb39a4f77e"
 dependencies = [
  "foldhash",
  "glob",
